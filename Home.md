@@ -1,3 +1,3 @@
 Welcome to the github-analysis wiki!
 
-* [Plan]([plan)
+* [Plan](Plan)
